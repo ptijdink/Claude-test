@@ -1,0 +1,5 @@
+# Default owners for everything in the repo.
+# Required for GitHub's "Require review from Code Owners" branch protection rule.
+# Add more entries (e.g. path-specific owners) as the team grows, e.g.:
+#   /src/payments/  @teammate-handle
+* @ptijdink
